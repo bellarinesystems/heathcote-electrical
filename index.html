@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heathcote Electrical | Licensed Electricians Lorne & Great Ocean Road</title>
+<meta name="description" content="Licensed local electricians in Lorne servicing the Great Ocean Road. Family-run for two generations, trusted by homeowners and holiday property owners.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;700;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root{
+    --yellow:#FFD60A;
+    --yellow-soft:#FFF8D1;
+    --yellow-tint:#FFFDF0;
+    --charcoal:#1A1A1F;
+    --charcoal-2:#2C2C34;
+    --grey:#5A5A66;
+    --line:#E8E8EC;
+    --white:#fff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Open Sans',sans-serif;color:var(--charcoal);line-height:1.65;background:var(--white);overflow-x:hidden}
+  h1,h2,h3,h4{font-family:'Raleway',sans-serif;line-height:1.15;color:var(--charcoal)}
+  h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:900;margin-bottom:1rem;letter-spacing:-.5px}
+  h3{font-size:1.25rem;font-weight:700;margin-bottom:.5rem}
+  a{color:inherit;text-decoration:none}
+  img,svg{max-width:100%;display:block}
+  .container{max-width:1200px;margin:0 auto;padding:0 24px}
+  section{padding:90px 0}
+  .eyebrow{display:inline-block;font-family:'Raleway',sans-serif;font-weight:700;font-size:.78rem;letter-spacing:3px;text-transform:uppercase;color:var(--charcoal);background:var(--yellow);padding:6px 14px;border-radius:2px;margin-bottom:1rem}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;font-family:'Raleway',sans-serif;font-weight:700;font-size:.95rem;letter-spacing:.5px;text-transform:uppercase;border-radius:4px;transition:all .25s ease;min-height:48px;cursor:pointer;border:2px solid transparent}
+  .btn-primary{background:var(--yellow);color:var(--charcoal)}
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 24px -8px rgba(255,214,10,.6);background:#FFE449}
+  .btn-outline{background:transparent;color:var(--white);border-color:var(--white)}
+  .btn-outline:hover{background:var(--white);color:var(--charcoal);transform:translateY(-3px)}
+  .btn-dark{background:var(--charcoal);color:var(--yellow)}
+  .btn-dark:hover{background:#000;transform:translateY(-3px)}
+
+  /* Navbar */
+  .nav{position:sticky;top:0;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);z-index:1000;border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;max-width:1200px;margin:0 auto}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Raleway',sans-serif;font-weight:900;font-size:1.15rem;letter-spacing:-.3px}
+  .logo-mark{width:38px;height:38px;background:var(--charcoal);display:flex;align-items:center;justify-content:center;border-radius:6px;color:var(--yellow);font-size:1.1rem;position:relative}
+  .logo-mark::after{content:"";position:absolute;inset:-3px;border:2px solid var(--yellow);border-radius:8px;opacity:.5}
+  .nav-links{display:flex;gap:30px;align-items:center}
+  .nav-links a{font-weight:600;font-size:.92rem;transition:color .2s}
+  .nav-links a:hover{color:#9A8000}
+  .nav-cta{background:var(--charcoal);color:var(--yellow)!important;padding:10px 18px;border-radius:4px}
+  .nav-cta:hover{background:var(--yellow);color:var(--charcoal)!important}
+  .hamburger{display:none;background:none;border:0;font-size:1.5rem;cursor:pointer;width:48px;height:48px;color:var(--charcoal)}
+
+  /* Hero */
+  .hero{position:relative;background:var(--charcoal);color:#fff;padding:120px 0 130px;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(135deg,rgba(255,214,10,.08) 0%,transparent 60%),radial-gradient(circle at 85% 20%,rgba(255,214,10,.15),transparent 50%);pointer-events:none}
+  .hero-grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:60px 60px;pointer-events:none;mask-image:linear-gradient(180deg,#000,transparent)}
+  .hero-inner{position:relative;display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:center}
+  .hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,214,10,.12);border:1px solid rgba(255,214,10,.4);color:var(--yellow);padding:8px 16px;border-radius:50px;font-size:.82rem;font-weight:600;margin-bottom:24px}
+  .hero h1{color:#fff;font-size:clamp(2.2rem,5vw,4rem);font-weight:900;letter-spacing:-1.5px;margin-bottom:24px}
+  .hero h1 span{color:var(--yellow);position:relative;display:inline-block}
+  .hero h1 span::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:6px;background:var(--yellow);opacity:.3;border-radius:3px}
+  .hero-sub{font-size:1.1rem;max-width:640px;color:#D4D4DC;margin-bottom:36px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+  .hero-art{position:relative;height:380px}
+  .hero-art .ring{position:absolute;border:2px solid var(--yellow);border-radius:50%;opacity:.5}
+  .hero-art .ring.r1{inset:0}
+  .hero-art .ring.r2{inset:30px;border-style:dashed;animation:spin 30s linear infinite}
+  .hero-art .ring.r3{inset:70px;opacity:.8}
+  .hero-art .bolt{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:7rem;color:var(--yellow);filter:drop-shadow(0 0 30px rgba(255,214,10,.4))}
+  .hero-art .dot{position:absolute;width:14px;height:14px;background:var(--yellow);border-radius:50%}
+  .hero-art .dot.d1{top:10%;right:8%}
+  .hero-art .dot.d2{bottom:15%;left:10%;width:8px;height:8px}
+  .hero-art .dot.d3{top:50%;right:0;width:6px;height:6px}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* About */
+  .about{background:var(--white)}
+  .about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center}
+  .about-text p{color:var(--grey);margin-top:18px;font-size:1.02rem}
+  .stats{display:grid;grid-template-columns:1fr;gap:18px}
+  .stat{background:linear-gradient(135deg,var(--yellow-soft),var(--yellow-tint));border-radius:14px;padding:28px 30px;display:flex;align-items:center;gap:24px;border-left:5px solid var(--yellow);position:relative;overflow:hidden}
+  .stat::after{content:"";position:absolute;top:-30px;right:-30px;width:120px;height:120px;background:radial-gradient(circle,rgba(255,214,10,.3),transparent 70%)}
+  .stat-num{font-family:'Raleway',sans-serif;font-weight:900;font-size:3rem;color:var(--charcoal);line-height:1;letter-spacing:-2px;min-width:120px}
+  .stat-label{font-weight:600;color:var(--charcoal-2);font-size:.95rem;position:relative;z-index:1}
+
+  /* Services */
+  .services{background:var(--yellow-tint);position:relative}
+  .services::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--yellow),transparent)}
+  .section-head{text-align:center;max-width:680px;margin:0 auto 60px}
+  .section-head p{color:var(--grey);font-size:1.05rem;margin-top:12px}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .service-card{background:#fff;padding:38px 32px;border-radius:12px;transition:all .3s ease;border:1px solid var(--line);position:relative;overflow:hidden}
+  .service-card::before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:var(--yellow);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+  .service-card:hover{transform:translateY(-8px);box-shadow:0 20px 40px -15px rgba(26,26,31,.15);border-color:transparent}
+  .service-card:hover::before{transform:scaleX(1)}
+  .service-icon{width:60px;height:60px;background:var(--charcoal);color:var(--yellow);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:22px;transition:all .3s ease}
+  .service-card:hover .service-icon{background:var(--yellow);color:var(--charcoal);transform:rotate(-8deg)}
+  .service-card p{color:var(--grey);font-size:.95rem}
+
+  /* Why Us */
+  .why{background:var(--white)}
+  .why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px}
+  .why-card{display:flex;gap:24px;padding:32px;border-radius:12px;background:var(--white);border:1px solid var(--line);transition:all .3s}
+  .why-card:hover{border-color:var(--yellow);box-shadow:0 10px 30px -10px rgba(0,0,0,.1)}
+  .why-icon{flex-shrink:0;width:64px;height:64px;border-radius:50%;background:var(--yellow);color:var(--charcoal);display:flex;align-items:center;justify-content:center;font-size:1.4rem}
+  .why-card h3{margin-bottom:8px}
+  .why-card p{color:var(--grey);font-size:.95rem}
+
+  /* Process */
+  .process{background:var(--charcoal);color:#fff;position:relative;overflow:hidden}
+  .process::before{content:"";position:absolute;top:-100px;right:-100px;width:400px;height:400px;background:radial-gradient(circle,rgba(255,214,10,.1),transparent 70%)}
+  .process h2{color:#fff}
+  .process .section-head p{color:#B5B5BD}
+  .process .eyebrow{background:var(--yellow);color:var(--charcoal)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative;margin-top:40px}
+  .steps::before{content:"";position:absolute;top:30px;left:8%;right:8%;height:2px;background:linear-gradient(90deg,var(--yellow) 0%,var(--yellow) 100%);background-size:14px 2px;background-image:repeating-linear-gradient(90deg,var(--yellow) 0,var(--yellow) 8px,transparent 8px,transparent 14px);z-index:0}
+  .step{position:relative;text-align:center;z-index:1}
+  .step-num{width:62px;height:62px;background:var(--yellow);color:var(--charcoal);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Raleway',sans-serif;font-weight:900;font-size:1.5rem;margin:0 auto 22px;border:6px solid var(--charcoal);box-shadow:0 0 0 2px var(--yellow)}
+  .step h3{color:#fff}
+  .step p{color:#B5B5BD;font-size:.92rem;margin-top:8px}
+
+  /* Testimonial / quote section */
+  .testimonials{background:var(--yellow-tint);background-image:radial-gradient(circle at 1px 1px,rgba(26,26,31,.08) 1px,transparent 0);background-size:24px 24px}
+  .quote-card{background:#fff;max-width:780px;margin:0 auto;padding:50px 50px;border-radius:16px;border-top:6px solid var(--yellow);box-shadow:0 20px 50px -20px rgba(0,0,0,.1);text-align:center;position:relative}
+  .quote-mark{position:absolute;top:-30px;left:50%;transform:translateX(-50%);width:60px;height:60px;background:var(--yellow);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--charcoal);font-size:1.6rem}
+  .stars{color:var(--yellow);font-size:1.3rem;letter-spacing:4px;margin-bottom:18px}
+  .quote-card p{font-size:1.1rem;color:var(--charcoal-2);font-style:italic;margin-bottom:20px}
+  .quote-card .who{font-weight:700;color:var(--charcoal);font-family:'Raleway',sans-serif}
+  .quote-note{text-align:center;margin-top:30px;color:var(--grey);font-size:.9rem}
+
+  /* FAQ */
+  .faq{background:var(--white)}
+  .faq-list{max-width:820px;margin:0 auto}
+  .faq-item{border:1px solid var(--line);border-radius:10px;margin-bottom:14px;overflow:hidden;transition:all .25s;background:#fff}
+  .faq-item.open{border-color:var(--yellow);box-shadow:0 8px 25px -10px rgba(0,0,0,.08)}
+  .faq-q{width:100%;text-align:left;padding:22px 26px;background:none;border:0;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;font-family:'Raleway',sans-serif;font-weight:700;font-size:1.02rem;color:var(--charcoal);min-height:48px}
+  .faq-q i{transition:transform .25s;color:var(--yellow);background:var(--charcoal);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0}
+  .faq-item.open .faq-q i{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--grey)}
+  .faq-item.open .faq-a{max-height:300px}
+  .faq-a div{padding:0 26px 22px}
+
+  /* Hours & Map */
+  .visit{background:var(--yellow-tint)}
+  .visit-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:stretch}
+  .hours-box{background:var(--charcoal);color:#fff;padding:40px;border-radius:14px;display:flex;flex-direction:column;justify-content:center}
+  .hours-box h3{color:#fff;font-size:1.5rem;margin-bottom:20px}
+  .hours-row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:.95rem}
+  .hours-row:last-child{border-bottom:0}
+  .hours-row span:first-child{color:#B5B5BD}
+  .hours-row span:last-child{color:var(--yellow);font-weight:600}
+  .hours-note{margin-top:20px;padding:16px;background:rgba(255,214,10,.1);border-left:3px solid var(--yellow);color:#D4D4DC;font-size:.9rem;border-radius:4px}
+  .map-wrap{border-radius:14px;overflow:hidden;min-height:380px;box-shadow:0 15px 40px -15px rgba(0,0,0,.15)}
+  .map-wrap iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+  /* Contact */
+  .contact{background:var(--white);text-align:center}
+  .contact-cta-card{background:linear-gradient(135deg,var(--charcoal) 0%,var(--charcoal-2) 100%);color:#fff;padding:60px 40px;border-radius:18px;max-width:900px;margin:0 auto;position:relative;overflow:hidden}
+  .contact-cta-card::before{content:"";position:absolute;top:-50px;right:-50px;width:250px;height:250px;background:radial-gradient(circle,rgba(255,214,10,.15),transparent 70%)}
+  .contact-cta-card::after{content:"\f0e7";font-family:"Font Awesome 6 Free";font-weight:900;position:absolute;bottom:-30px;left:-20px;font-size:200px;color:rgba(255,214,10,.05)}
+  .contact-cta-card h2{color:#fff;position:relative;z-index:1}
+  .contact-cta-card p{color:#D4D4DC;margin:18px auto 30px;max-width:520px;position:relative;z-index:1}
+  .call-btn{display:inline-flex;align-items:center;gap:14px;background:var(--yellow);color:var(--charcoal);padding:22px 38px;border-radius:8px;font-family:'Raleway',sans-serif;font-weight:900;font-size:1.4rem;letter-spacing:-.3px;transition:all .3s;position:relative;z-index:1}
+  .call-btn:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 20px 40px -10px rgba(255,214,10,.4)}
+  .call-btn i{font-size:1.2rem}
+  .contact-meta{margin-top:30px;display:flex;justify-content:center;gap:30px;flex-wrap:wrap;color:#B5B5BD;font-size:.95rem;position:relative;z-index:1}
+  .contact-meta i{color:var(--yellow);margin-right:8px}
+
+  .form-card{max-width:680px;margin:60px auto 0;background:var(--yellow-tint);padding:40px;border-radius:14px;border:1px solid var(--line);text-align:left}
+  .form-card h3{margin-bottom:6px;font-size:1.4rem}
+  .form-card p{color:var(--grey);margin-bottom:24px;font-size:.95rem}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+  .form-card input,.form-card textarea{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:6px;font-family:inherit;font-size:.95rem;background:#fff;transition:border-color .2s}
+  .form-card input:focus,.form-card textarea:focus{outline:0;border-color:var(--yellow);box-shadow:0 0 0 3px rgba(255,214,10,.2)}
+  .form-card textarea{margin-bottom:18px;resize:vertical;min-height:120px}
+
+  /* Footer */
+  footer{background:var(--charcoal);color:#B5B5BD;padding:70px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;margin-bottom:50px}
+  footer h4{color:#fff;font-family:'Raleway',sans-serif;font-size:1rem;margin-bottom:18px;text-transform:uppercase;letter-spacing:1.5px}
+  footer h4::after{content:"";display:block;width:30px;height:3px;background:var(--yellow);margin-top:8px}
+  footer .logo{color:#fff;margin-bottom:16px}
+  footer ul{list-style:none}
+  footer li{margin-bottom:10px;font-size:.92rem}
+  footer a:hover{color:var(--yellow)}
+  footer .small{font-size:.92rem;line-height:1.7}
+  footer .small i{color:var(--yellow);width:18px;margin-right:8px}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;text-align:center;font-size:.85rem;color:#7A7A85}
+
+  /* Responsive */
+  @media (max-width:980px){
+    .hero-inner{grid-template-columns:1fr;gap:30px}
+    .hero-art{height:280px;max-width:380px;margin:0 auto}
+    .about-grid{grid-template-columns:1fr;gap:40px}
+    .services-grid{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr);gap:36px}
+    .steps::before{display:none}
+    .visit-grid{grid-template-columns:1fr;gap:24px}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:30px}
+  }
+  @media (max-width:768px){
+    section{padding:70px 0}
+    .nav-links{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:0;border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .3s}
+    .nav-links.open{max-height:500px;padding:10px 0}
+    .nav-links a{width:100%;padding:14px 24px;border-bottom:1px solid var(--line)}
+    .nav-cta{margin:10px 24px;text-align:center}
+    .hamburger{display:flex;align-items:center;justify-content:center}
+    .hero{padding:80px 0 90px}
+    .why-grid,.services-grid{grid-template-columns:1fr}
+    .form-row{grid-template-columns:1fr}
+    .quote-card{padding:40px 24px}
+    .foot-grid{grid-template-columns:1fr;gap:36px}
+    .stat-num{font-size:2.4rem;min-width:90px}
+    .stat{padding:22px}
+  }
+  @media (max-width:480px){
+    .container{padding:0 18px}
+    .btn{padding:14px 20px;font-size:.85rem;width:100%;justify-content:center}
+    .hero-actions{flex-direction:column}
+    .hours-box{padding:28px}
+    .contact-cta-card{padding:44px 24px}
+    .call-btn{font-size:1.1rem;padding:18px 24px;width:100%;justify-content:center}
+    .why-card{flex-direction:column;gap:14px;padding:26px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo"><span class="logo-mark"><i class="fa-solid fa-bolt"></i></span> Heathcote Electrical</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="nav-cta">Call Now</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-grid-bg"></div>
+  <div class="container hero-inner">
+    <div>
+      <span class="hero-tag"><i class="fa-solid fa-location-dot"></i> Lorne · Great Ocean Road</span>
+      <h1>Two Generations of <span>Trusted Electrical Work</span> Along the Great Ocean Road</h1>
+      <p class="hero-sub">Heathcote Electrical is a fully licensed, family-run team based in Lorne, looking after homes, holiday properties and businesses from Aireys Inlet through to Wye River and beyond.</p>
+      <div class="hero-actions">
+        <a href="tel:0417587039" class="btn btn-primary"><i class="fa-solid fa-phone"></i> Call Heathcote Electrical</a>
+        <a href="#contact" class="btn btn-outline">Request a Quote</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="ring r1"></div>
+      <div class="ring r2"></div>
+      <div class="ring r3"></div>
+      <div class="bolt"><i class="fa-solid fa-bolt"></i></div>
+      <span class="dot d1"></span>
+      <span class="dot d2"></span>
+      <span class="dot d3"></span>
+    </div>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-text">
+      <span class="eyebrow">About Us</span>
+      <h2>Local Sparkies, Lorne Born and Bred</h2>
+      <p>Heathcote Electrical has been part of the Lorne community for two generations, and that history shapes how we work. We know the quirks of the older beach houses tucked into the hills, the demands of busy hospitality venues along Mountjoy Parade, and the realities of running a holiday rental when you're not in town.</p>
+      <p>Our team is fully licensed, properly insured, and committed to doing the job right the first time — because around here, your neighbours are also our neighbours.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="stat-num">2nd</div><div class="stat-label">Generation Family Business</div></div>
+      <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Licensed &amp; Insured</div></div>
+      <div class="stat"><div class="stat-num">30+</div><div class="stat-label">Years Serving Lorne</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">What We Do</span>
+      <h2>Electrical Services Built for the Coast</h2>
+      <p>Whether it's your weekender, your shopfront or your forever home, we've got the experience to handle it properly.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card"><div class="service-icon"><i class="fa-solid fa-plug"></i></div><h3>Residential Electrical</h3><p>From rewiring weathered beach houses to installing new lighting and powerpoints, we handle the lot for Lorne homeowners. Every job is finished to Australian Standards and tidied up like we were never there.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div><h3>Holiday Property Maintenance</h3><p>If you own a rental along the coast, we can take care of safety checks, repairs and tenant call-outs while you're back in town. Reliable communication and clean invoicing make managing your property from afar genuinely easy.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fa-solid fa-bolt"></i></div><h3>Commercial Fit-Outs &amp; Repairs</h3><p>Cafes, shops and accommodation providers across Lorne and the Great Ocean Road rely on us for fit-outs, switchboard upgrades and ongoing maintenance. We work around your trading hours so your business keeps ticking over.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fa-solid fa-lightbulb"></i></div><h3>Lighting Design &amp; Installation</h3><p>Whether it's warm coastal lighting for a renovation or efficient LED upgrades to cut power bills, we'll plan and install lighting that actually suits the space. Indoor, outdoor, feature or functional — we've done it all.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fa-solid fa-clipboard-check"></i></div><h3>Safety Inspections &amp; Compliance</h3><p>Smoke alarm checks, switchboard assessments, RCD testing and full compliance reports for landlords and managers. We make sure your property meets current Victorian electrical safety regulations, no shortcuts.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fa-solid fa-phone-volume"></i></div><h3>Friendly Local Advice</h3><p>Not sure where to start? Ring us — we'll have a chat, point you in the right direction, and give you an honest opinion before you spend a cent. That's how we've always done things in Lorne.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Why Choose Us</span>
+      <h2>The Team Lorne Trusts</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><div class="why-icon"><i class="fa-solid fa-house-chimney"></i></div><div><h3>Genuinely Local</h3><p>We've been part of Lorne for two generations and aren't going anywhere. When you call, you're speaking with someone who knows the street, the building, and often the previous owner.</p></div></div>
+      <div class="why-card"><div class="why-icon"><i class="fa-solid fa-certificate"></i></div><div><h3>Fully Licensed Electricians</h3><p>Every job is carried out by qualified, licensed electricians and signed off to Australian Standards. You get peace of mind, proper documentation, and work that holds up.</p></div></div>
+      <div class="why-card"><div class="why-icon"><i class="fa-solid fa-key"></i></div><div><h3>Reliable for Absent Owners</h3><p>Holiday home owners trust us to be the eyes and hands on the ground when something goes wrong. Clear updates, fair pricing and no need to drive down from Melbourne to chase tradies.</p></div></div>
+      <div class="why-card"><div class="why-icon"><i class="fa-solid fa-clock"></i></div><div><h3>Consistent, Dependable Hours</h3><p>We keep regular business hours so you always know when you can reach us. No chasing a mobile that never gets answered — just a local team that turns up when we say we will.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">How It Works</span>
+      <h2>From First Call to Job Done</h2>
+      <p>A straightforward four-step process that keeps you informed and in control the whole way.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><h3>Give Us a Call</h3><p>Ring us on 0417 587 039 and tell us what's going on — we'll talk it through and book a time that suits.</p></div>
+      <div class="step"><div class="step-num">2</div><h3>On-Site Assessment</h3><p>We come out to your property in Lorne or along the coast, take a proper look, and give you a clear quote with no surprises.</p></div>
+      <div class="step"><div class="step-num">3</div><h3>The Work Gets Done</h3><p>Our licensed team carries out the job safely, efficiently and to Australian Standards, leaving the site clean when we leave.</p></div>
+      <div class="step"><div class="step-num">4</div><h3>Aftercare &amp; Follow-Up</h3><p>We check in to make sure everything's running as it should and stay available for any questions down the track.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Testimonials</span>
+      <h2>What Our Lorne Neighbours Say</h2>
+    </div>
+    <div class="quote-card">
+      <div class="quote-mark"><i class="fa-solid fa-quote-right"></i></div>
+      <div class="stars">★★★★★</div>
+      <p>"Two generations of solid, honest electrical work — that's the kind of reputation that takes decades to build along the coast. Heathcote Electrical is the local team that homeowners and holiday property owners across Lorne and the Great Ocean Road have come to rely on."</p>
+      <div class="who">— The Lorne Community</div>
+    </div>
+    <p class="quote-note">Got a story to share? Give us a ring on <strong>0417 587 039</strong> — we'd love to hear it.</p>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Common Questions, Answered</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q">Do you service properties outside of Lorne?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><div>Yes, we look after homes and businesses right across the Great Ocean Road region, including Aireys Inlet, Fairhaven, Wye River and Apollo Bay. Just give us a call and we'll let you know when we can get to you.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Can you handle work on a holiday rental while I'm not there?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><div>Absolutely — we look after a number of holiday properties for owners based in Melbourne, Geelong and further afield. We'll coordinate access, send through photos and a clear invoice, and keep you in the loop the whole way.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Are you licensed and insured?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><div>Yes, every electrician on our team is fully licensed in Victoria and we carry full public liability insurance. All work is completed to Australian Standards and we provide compliance certificates where required.</div></div></div>
+      <div class="faq-item"><button class="faq-q">How quickly can you get to an electrical issue?<i class="fa-solid fa-plus"></i></button><div class="faq-a"><div>For urgent issues like loss of power or safety concerns, we do our best to get to you the same day. For general work, we'll book a time that suits and stick to it — being local means we're rarely far away.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Find Us</span>
+      <h2>Hours &amp; Location</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="hours-box">
+        <h3><i class="fa-solid fa-clock" style="color:var(--yellow);margin-right:10px"></i>Business Hours</h3>
+        <div class="hours-row"><span>Monday</span><span>By Appointment</span></div>
+        <div class="hours-row"><span>Tuesday</span><span>By Appointment</span></div>
+        <div class="hours-row"><span>Wednesday</span><span>By Appointment</span></div>
+        <div class="hours-row"><span>Thursday</span><span>By Appointment</span></div>
+        <div class="hours-row"><span>Friday</span><span>By Appointment</span></div>
+        <div class="hours-row"><span>Saturday</span><span>By Appointment</span></div>
+        <div class="hours-row"><span>Sunday</span><span>Closed</span></div>
+        <div class="hours-note"><i class="fa-solid fa-circle-info" style="color:var(--yellow);margin-right:6px"></i> For urgent issues, ring us anytime on 0417 587 039 — we'll do our best to help.</div>
+      </div>
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps?q=2+George+St,+Lorne+VIC+3232&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Heathcote Electrical, 2 George St Lorne"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-cta-card">
+      <span class="eyebrow">Get in Touch</span>
+      <h2>Ready When You Are</h2>
+      <p>Pick up the phone for the fastest response, or send us a quick message and we'll be back in touch shortly.</p>
+      <a href="tel:0417587039" class="call-btn"><i class="fa-solid fa-phone"></i> 0417 587 039</a>
+      <div class="contact-meta">
+        <span><i class="fa-solid fa-location-dot"></i>2 George St, Lorne VIC 3232</span>
+        <span><i class="fa-solid fa-envelope"></i>via the form below</span>
+      </div>
+    </div>
+
+    <form class="form-card" action="mailto:info@heathcoteelectrical.com.au" method="post" enctype="text/plain">
+      <h3>Request a Quote</h3>
+      <p>Tell us a bit about the job and we'll get back to you with the next steps.</p>
+      <div class="form-row">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="tel" name="phone" placeholder="Phone number" required>
+      </div>
+      <div class="form-row">
+        <input type="email" name="email" placeholder="Email address" required>
+        <input type="text" name="suburb" placeholder="Suburb (e.g. Lorne)">
+      </div>
+      <textarea name="message" placeholder="What can we help with?" required></textarea>
+      <button type="submit" class="btn btn-dark"><i class="fa-solid fa-paper-plane"></i> Send Enquiry</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo"><span class="logo-mark"><i class="fa-solid fa-bolt"></i></span> Heathcote Electrical</a>
+        <p class="small" style="margin-top:14px">A second-generation, family-run electrical business based in Lorne, servicing the Great Ocean Road from Aireys Inlet to Apollo Bay.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li>Residential Electrical</li>
+          <li>Holiday Property Maintenance</li>
+          <li>Commercial Fit-Outs</li>
+          <li>Lighting Design</li>
+          <li>Safety &amp; Compliance</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p class="small"><i class="fa-solid fa-phone"></i><a href="tel:0417587039">0417 587 039</a></p>
+        <p class="small"><i class="fa-solid fa-location-dot"></i>2 George St,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Lorne VIC 3232</p>
+        <p class="small"><i class="fa-solid fa-circle-check"></i>Fully licensed &amp; insured</p>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 Heathcote Electrical. All rights reserved. | Proudly serving Lorne &amp; the Great Ocean Road.</div>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    const open = navLinks.classList.contains('open');
+    hamburger.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    hamburger.innerHTML = '<i class="fa-solid fa-bars"></i>';
+  }));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+</script>
+</body>
+</html>
